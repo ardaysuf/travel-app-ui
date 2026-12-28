@@ -10,7 +10,7 @@ import React from 'react';
 import {Image} from 'react-native';
 import Style from './styles';
 import {Icons, Images} from '../../assets';
-import {FilterComp, PlaceComp} from '../../components';
+import {OverviewComp, PlaceComp} from '../../components';
 import {RoutesNames} from '../../config';
 import LinearGradient from 'react-native-linear-gradient';
 

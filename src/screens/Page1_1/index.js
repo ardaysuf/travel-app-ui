@@ -1,6 +1,5 @@
 import {StyleSheet, Text, TouchableOpacity, View} from 'react-native';
 import React from 'react';
-import {TextComp} from '../../components';
 import Style from './styles';
 import Icons from '../../assets/icons';
 import { Image } from 'react-native';

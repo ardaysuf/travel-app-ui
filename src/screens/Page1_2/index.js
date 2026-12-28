@@ -10,7 +10,7 @@ import React from 'react';
 import {Image} from 'react-native';
 import Style from './styles';
 import {Icons, Images} from '../../assets';
-import {FilterComp, PlaceComp, BottomComp} from '../../components';
+import {FilterComp, PlaceComp} from '../../components';
 import {RoutesNames} from '../../config';
 
 const Page1_2 = ({navigation}) => {
