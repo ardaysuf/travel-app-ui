@@ -16,7 +16,7 @@ A React Native interface study for a travel app, built with reusable components 
 src/assets/       Icons and images
 src/components/   Reusable components (FilterComp, OverviewComp, PlaceComp)
 src/config/       Route names
-src/routes/       Stack and tab navigation
+src/routes/       Tab navigation
 src/screens/      Screens
 ```
 
@@ -38,3 +38,7 @@ Then, in a second terminal:
 ```bash
 npm run android
 ```
+
+## License
+
+Released under the [MIT License](LICENSE). The license covers the code. The photos and icons belong to their respective owners.
